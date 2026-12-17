@@ -6,7 +6,8 @@
 			"Beginneruser",
 			"FarsiNevis",
 			"Jeeputer",
-			"Mjbmr"
+			"Mjbmr",
+			"LProfo"
 		]
 	},
 	"datatransfer-desc": "اجازه برای واردات و صادرات اطلاعات حاوی الگوهای تماس",
@@ -27,7 +28,7 @@
 	"importxml": "درون‌ریزی ایکس‌ام‌ال",
 	"dt_import_selectfile": "لطفاً پرونده $1 را برای درون‌ریزی انتخاب کنید:",
 	"dt_import_encodingtype": "نوع کدگذاری:",
-	"dt_import_forexisting": "برای صفحاتی که در حال حاضر وجود دارند:",
+	"dt_import_forexisting": "برای صفحه‌هایی که از پیش وجود دارند:",
 	"dt_import_overwriteexisting": "رونویسی محتوای موجود",
 	"dt_import_mergeintoexisting": "رونویسی فقط زمینه‌های شامل در پوشه",
 	"dt_import_skipexisting": "پرش",
