@@ -1,0 +1,43 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"datatransfer-desc": "سانچہ سݙاں وچ موجود ڈیٹا درآمد تے برآمد کرݨ دی اجازت ݙیندی ہے",
+	"viewxml": "XML ݙیکھو",
+	"dt_viewxml_docu": "مہربانی کرکے XML فارمیٹ وچ ݙیکھݨ کیتے ہیٹھ ݙتیاں کیٹیگریاں تے ناں تھاں چُݨو۔",
+	"dt_viewxml_categories": "کیٹیگریاں",
+	"dt_viewxml_namespaces": "ناں تھاں",
+	"dt_viewxml_simplifiedformat": "سادہ فارمیٹ",
+	"dt_xml_namespace": "ناں تھاں",
+	"dt_xml_pages": "صفحے",
+	"dt_xml_page": "Page",
+	"dt_xml_template": "Template",
+	"dt_xml_field": "Field",
+	"dt_xml_name": "Name",
+	"dt_xml_title": "Title",
+	"dt_xml_id": "ID",
+	"dt_xml_freetext": "Free Text",
+	"dt_xml_slot": "Slot",
+	"importxml": "XML درآمد کرو",
+	"dt_import_selectfile": "مہربانی کرکے درآمد کرݨ کیتے $1 فائل چُݨو:",
+	"dt_import_encodingtype": "انکوڈنگ قسم:",
+	"dt_import_forexisting": "پہلے موجود صفحیاں کیتے:",
+	"dt_import_overwriteexisting": "موجود مواد اُتے لکھو",
+	"dt_import_mergeintoexisting": "صرف فائل وچ موجود خانے اُتے لکھو",
+	"dt_import_skipexisting": "چھوڑو",
+	"dt_import_appendtoexisting": "موجود مواد نال رلاؤ",
+	"dt_import_summarydesc": "درآمد خلاصہ:",
+	"dt_import_editsummary": "{{ucfirst:$1}} درآمد",
+	"dt_import_importing": "درآمد تھیندا پئے...",
+	"dt_import_success": "$2 فائل توں {{PLURAL:$1|ہک صفحہ|$1 صفحے}} بݨے ویسن۔",
+	"importcsv": "CSV درآمد کرو",
+	"importspreadsheet": "سپریڈ شیٹ درآمد کرو",
+	"dt_importcsv_badheader": "غلطی: کالم $1 سرخی، '$2'، یا '$3'، '$4' یا 'template_name[field_name]' شکل دی ہووݨی چاہیدی ہے",
+	"action-datatransferimport": "ڈیٹا درآمد کرو",
+	"right-datatransferimport": "ڈیٹا درآمد کرو",
+	"dt_filetype_xml": "XML",
+	"dt_filetype_csv": "سی ایس وی",
+	"dt_filetype_spreadsheet": "اسپریڈ شیٹ"
+}
